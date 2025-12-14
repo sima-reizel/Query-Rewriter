@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="UTF-8">
+    <title>Rewriter Settings & Search</title>
+    <link rel="stylesheet" href="./popup.css">
+</head>
+<body>
+    <h2>Query Rewriter Settings</h2>
+
+    <label for="negative-keywords">Negative Keywords:</label>
+    <textarea id="negative-keywords" rows="3"></textarea>
+
+    <button id="save-settings-btn">Save Settings</button>
+    <p id="status-message"></p>
+
+    <hr>
+
+    <h3>Direct Search</h3>
+    <input type="text" id="search-term" placeholder="Enter search query" />
+    <button id="direct-search-btn">Search via API</button>
+
+    <select id="search-engine">
+        <option value="google">Google</option>
+        <option value="bing">Bing</option>
+        <option value="duckduckgo">DuckDuckGo</option>
+    </select>
+
+    <script type="module" src="./popup.js"></script>
+</body>
+</html>

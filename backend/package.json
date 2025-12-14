@@ -1,0 +1,17 @@
+{
+  "name": "query-rewriter-backend",
+  "version": "1.0.0",
+  "type": "module",
+  "description": "Backend for Query Rewriter Chrome extension",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "author": "generated",
+  "license": "MIT",
+  "dependencies": {
+    "cors": "^2.8.5",
+    "dotenv": "^17.2.3",
+    "express": "^4.18.2"
+  }
+}
